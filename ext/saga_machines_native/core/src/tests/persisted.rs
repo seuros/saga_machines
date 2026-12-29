@@ -31,7 +31,7 @@ fn every_reachable_snapshot_and_pending_action_round_trips() {
             "{json}"
         );
         if let Some(action) = saga.pending() {
-            let mut resumed = saga.clone();
+            let mut resumed = saga;
             let json = stored(&action);
             let read_back: Option<Action> = read(&json);
             assert_eq!(read_back, Some(action), "{json}");
