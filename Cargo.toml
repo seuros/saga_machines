@@ -8,11 +8,11 @@ rust-version = "1.100.1"
 license = "MIT"
 [workspace.dependencies]
 saga-machines = { path = "ext/saga_machines_native/core" }
-magnus = { version = "0.9.3", default-features = false }
+magnus = { version = "0.10", default-features = false, features = ["typed_data"] }
 rb-sys = { version = "0.9.130", default-features = false, features = ["stable-api-compiled-fallback"] }
 dedup-machines = ">=0.8"
 periscope-machines = ">=0.5"
-matryona-machines = { version = ">=0.7", default-features = false }
+matryona-machines = { version = ">=0.8", default-features = false }
 serde = { version = "1.0.229", default-features = false, features = ["derive"] }
 serde_json = { version = "1.0.154", default-features = false, features = ["alloc"] }
 [workspace.lints.rust]
