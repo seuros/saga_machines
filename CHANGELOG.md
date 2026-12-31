@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.1](https://github.com/seuros/saga_machines/compare/saga_machines/v0.8.0...saga_machines/v0.8.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** raise the dedup-machines floor to 0.8.1 ([7ca7e94](https://github.com/seuros/saga_machines/commit/7ca7e9425ee937df1086a219b0f81332660fd5e4))
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([e174392](https://github.com/seuros/saga_machines/commit/e174392550a44e0b77240ed1ca79398fc8d58f16))
+
 ## [0.8.0](https://github.com/seuros/saga_machines/compare/saga_machines/v0.7.0...saga_machines/v0.8.0) (2026-11-20)
 
 

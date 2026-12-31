@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.1](https://github.com/seuros/saga_machines/compare/saga-machines-v0.9.0...saga-machines-v0.9.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([e174392](https://github.com/seuros/saga_machines/commit/e174392550a44e0b77240ed1ca79398fc8d58f16))
+
 ## [0.9.0](https://github.com/seuros/saga_machines/compare/saga-machines-v0.8.0...saga-machines-v0.9.0) (2026-11-20)
 
 
