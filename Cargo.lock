@@ -69,9 +69,9 @@ dependencies = [
 
 [[package]]
 name = "dedup-machines"
-version = "0.8.0"
+version = "0.8.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "35d01faa83a25e18431ecec2a7d092ef355ae52de60069b7b8f9508f35bfbd62"
+checksum = "c49dd413420a7a87099437bc1b01af89171709eb93bc68b04ae055cc9d8ebb41"
 dependencies = [
  "periscope-machines",
 ]
